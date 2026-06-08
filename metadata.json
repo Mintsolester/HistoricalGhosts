@@ -1,0 +1,6 @@
+{
+  "name": "HistoricalGhosts",
+  "description": "A living simulation of historical thinkers in a science-fiction museum style. Converse, put thinkers in a room together, trigger autonomous debates, and explore interactive knowledge indexes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
